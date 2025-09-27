@@ -1,0 +1,25 @@
+{
+  "name": "export-plugin",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  	"start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/x5llooD/Export-Plugin.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/x5llooD/Export-Plugin/issues"
+  },
+  "homepage": "https://github.com/x5llooD/Export-Plugin#readme",
+  "dependencies": {
+    "axios": "^1.12.2",
+    "express": "^5.1.0",
+    "form-data": "^4.0.4"
+  }
+}
